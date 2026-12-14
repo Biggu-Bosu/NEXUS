@@ -15,14 +15,21 @@ def iniciar_nexus():
     print("================================")
 
     while True:
-        texto = input("interacciones basicas")
+        texto = input("> ").lower()
 
-        if texto.lower() == "hola":
+        if texto == "hola":
             print(f"hola mucho gusto soy {nombre}")
-        elif texto.lower() == "ayuda":
-            print("menu de ayuda")
-        elif texto.lower() == "salir":
+        elif texto == "ayuda":
+            print("(hola) saludo")
+            print("(version) muestra la version actual de NEXUS")
+            print("(salir) Termina la conversacion")
+            print("(ayuda) Muestra este menu")
+        elif texto ==  "version":
+             print(f"Versión: {version}")
+        elif texto == "salir":
             break
+        else:
+            print("comando no valido ")
     print(f"{nombre} fuera")    
         
 
